@@ -36,7 +36,7 @@ def main(args):
     if parsed_args.mode == "copy":
         create_copy_in_cwd(
             filepath=ENV_FILE_DIR_PATH / parsed_args.filename,
-            filename=parsed_args.export_name,
+            filename=parsed_args.name,
         )
 
 
